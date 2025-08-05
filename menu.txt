@@ -1,5 +1,6 @@
 Ice americano -> 2,000\
 
-kim proposal ->
-ice duyoulatte -> 2,700\
-ice hongchalatte -> 3,200\
+lee proposal ->
+chocolate cookie -> 4,500\
+chocolate cake -> 5,500\
+chocolate icecream -> 3,400\
