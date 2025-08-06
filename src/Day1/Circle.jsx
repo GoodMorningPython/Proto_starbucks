@@ -1,4 +1,4 @@
-const Circle = (props) => {
+/* const Circle = (props) => {
   const circleStyle = {
     width: props.width,
     height: props.height,
@@ -8,3 +8,4 @@ const Circle = (props) => {
   return <div style={circleStyle}></div>;
 };
 export default Circle;
+ */
