@@ -1,6 +1,19 @@
-import Quiz1 from "./Day1/Quiz1";
-function App() {
-  return <Quiz1></Quiz1>;
-}
+import SocialLogin from "./Day1/SocialLogin";
+
+const App = () => {
+  const sns = [
+    { name: "Facebook" },
+    { name: "Twitch" },
+    { name: "Dribble" },
+    { name: "Apple" },
+  ];
+  return (
+    <>
+      {sns.map((v) => (
+        <SocialLogin {...v} />
+      ))}
+    </>
+  );
+};
 
 export default App;
